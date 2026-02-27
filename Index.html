@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance App</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            width: 300px;
+            padding: 20px;
+            margin: 100px auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 5px;
+        }
+        button {
+            padding: 8px 15px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Attendance Portal</h2>
+
+    <input type="text" placeholder="Enter Student Name">
+    <input type="text" placeholder="Enter Roll Number">
+
+    <button onclick="markAttendance()">Mark Present</button>
+
+    <p id="message"></p>
+</div>
+
+<script>
+function markAttendance() {
+    document.getElementById("message").innerHTML = "Attendance Marked Successfully!";
+}
+</script>
+
+</body>
+</html>
